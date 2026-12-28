@@ -1,0 +1,12 @@
+winget install --id Git.Git -e
+
+
+git --version
+
+git config --global user.email "your@email.com"
+
+Part 3: Connect to GitHub (Using SSH)
+
+my project
+
+1. git init
